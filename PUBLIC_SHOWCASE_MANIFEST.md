@@ -57,6 +57,7 @@ The following content must not be published and is excluded by `.gitignore` wher
 - Streamlit dashboard completed
 - Automated tests passed
 - Safety and screenshot preparation documents completed
-- Ready for local screenshot preparation
+- Six public-safe local screenshots captured and referenced in README
+- Local public showcase preparation completed
 - Not pushed to GitHub yet
 - No GitHub remote created by this stage

@@ -42,6 +42,12 @@ st.markdown(
                   text-align:center; box-shadow:0 8px 24px rgba(0,0,0,.04); }
     .score-number { font-size:4rem; font-weight:750; line-height:1; color:#0066cc; }
     .score-label { color:#6e6e73; margin-top:8px; }
+    .status-card { background:#fff; border:1px solid #e5e5e7; border-radius:16px; padding:17px;
+                   min-height:118px; box-shadow:0 5px 18px rgba(0,0,0,.03); display:flex;
+                   flex-direction:column; justify-content:center; }
+    .status-label { color:#6e6e73; font-size:.86rem; }
+    .status-value { color:#1d1d1f; font-size:1.45rem; font-weight:650; line-height:1.2;
+                    margin-top:9px; overflow-wrap:anywhere; }
     .analysis-card { background:#fff; border:1px solid #e5e5e7; border-radius:18px;
                      padding:18px 20px; min-height:150px; margin-bottom:10px; }
     .analysis-card h4 { margin:0 0 9px; }
@@ -138,7 +144,7 @@ if analyze:
         report_path = save_markdown_report(idea, result, PROJECT_DIR / "outputs")
         st.session_state.result = result
         st.session_state.analyzed_idea = idea
-        st.session_state.report_path = str(report_path)
+        st.session_state.report_path = str(report_path.relative_to(PROJECT_DIR))
 
 if "result" not in st.session_state:
     st.info("填写想法并点击 Analyze Idea，或从左侧加载示例。")
@@ -156,10 +162,25 @@ with score_col:
         unsafe_allow_html=True,
     )
 with metrics_col:
-    metric_a, metric_b, metric_c = st.columns(3)
-    metric_a.metric("机会等级", result.opportunity_level)
-    metric_b.metric("风险等级", result.risk_level)
-    metric_c.metric("风险扣分", f"-{result.risk_penalty}")
+    metric_a, metric_b, metric_c = st.columns([1.4, 1, 0.8])
+    with metric_a:
+        st.markdown(
+            f'<div class="status-card"><div class="status-label">机会等级</div>'
+            f'<div class="status-value">{result.opportunity_level}</div></div>',
+            unsafe_allow_html=True,
+        )
+    with metric_b:
+        st.markdown(
+            f'<div class="status-card"><div class="status-label">风险等级</div>'
+            f'<div class="status-value">{result.risk_level}</div></div>',
+            unsafe_allow_html=True,
+        )
+    with metric_c:
+        st.markdown(
+            f'<div class="status-card"><div class="status-label">风险扣分</div>'
+            f'<div class="status-value">-{result.risk_penalty}</div></div>',
+            unsafe_allow_html=True,
+        )
     st.write(result.explanation["summary"])
 
 st.header("3. Dimension Breakdown")

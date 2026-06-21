@@ -6,9 +6,33 @@
 
 ## Screenshots
 
-Screenshots will be added after local UI capture.
+All screenshots below were captured locally with the built-in, public-safe **AI 作品集项目评分器** sample. No private user or customer data is shown.
 
-Planned captures: Home / Hero, Idea Input, Score Result, Dimension Breakdown, Business Analysis, and Export Report. See [`docs/SCREENSHOTS_GUIDE.md`](docs/SCREENSHOTS_GUIDE.md) for filenames and the public-data checklist. No nonexistent image is linked here, so the README remains free of broken-image placeholders.
+### Home / Hero
+
+![Home Hero](portfolio/screenshots/01_home_hero.png)
+
+### Idea Input
+
+![Idea Input](portfolio/screenshots/02_idea_input.png)
+
+### Total Score Result
+
+![Total Score Result](portfolio/screenshots/03_score_result.png)
+
+### Dimension Breakdown
+
+![Dimension Breakdown](portfolio/screenshots/04_dimension_breakdown.png)
+
+### Business Analysis
+
+![Business Analysis](portfolio/screenshots/05_business_analysis.png)
+
+### Export Report
+
+![Export Report](portfolio/screenshots/06_export_report.png)
+
+Capture guidance and the public-data checklist are documented in [`docs/SCREENSHOTS_GUIDE.md`](docs/SCREENSHOTS_GUIDE.md).
 
 ## What it does
 
@@ -141,7 +165,7 @@ Risk Level is a keyword-based reminder—not a legal conclusion or security audi
 - [x] Markdown and CSV exports
 - [x] Automated test suite
 - [x] Public-safe sample outputs and showcase documentation
-- [ ] Final README screenshots
+- [x] Final README screenshots
 - [ ] Multi-idea comparison
 - [ ] User-defined weights
 - [ ] PDF export

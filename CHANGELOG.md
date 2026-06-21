@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.0 - IdeaScoreAgent-004
+
+- Captured local showcase screenshots
+- Updated README screenshot section
+- Final public showcase safety check
+- GitHub public release preparation
+- Verified portfolio assets
+
 ## 0.3.0 - IdeaScoreAgent-003
 
 - Portfolio showcase preparation
