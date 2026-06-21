@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.env
+.env.*
+*.log
+.streamlit/secrets.toml
+
+# Local user-generated reports are private by default.
+outputs/*.md
+outputs/*.csv
+outputs/*.pdf
+outputs/*.docx
+outputs/*.xlsx
+!outputs/.gitkeep
+
+# IDE, test, coverage, and build artifacts.
+.idea/
+.vscode/
+.pytest_cache/
+.coverage
+dist/
+build/

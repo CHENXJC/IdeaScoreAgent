@@ -1,0 +1,11 @@
+﻿idea_name,total_score,opportunity_level,risk_level,risk_penalty,dimension,dimension_score,interpretation
+AI 作品集项目评分器,71.9,Good Opportunity,Low Risk,0,Pain Intensity / 痛点强度,7.6,基础良好；用近期真实案例、耗时和损失验证痛点。
+AI 作品集项目评分器,71.9,Good Opportunity,Low Risk,0,Frequency / 使用频率,3.8,证据薄弱；记录一周内实际发生次数与批量规模。
+AI 作品集项目评分器,71.9,Good Opportunity,Low Risk,0,Willingness to Pay / 付费意愿,6.9,基础良好；测试预算拥有者、购买触发点和价格区间。
+AI 作品集项目评分器,71.9,Good Opportunity,Low Risk,0,MVP Feasibility / MVP 可行性,8.5,优势明显；压缩为单一输入、核心处理和一个结果页。
+AI 作品集项目评分器,71.9,Good Opportunity,Low Risk,0,Data Availability / 数据可获得性,5.0,需要验证；优先使用授权、匿名、本地或公开样本。
+AI 作品集项目评分器,71.9,Good Opportunity,Low Risk,0,Differentiation / 差异化,6.3,需要验证；明确相对通用 Prompt 的垂直工作流优势。
+AI 作品集项目评分器,71.9,Good Opportunity,Low Risk,0,Portfolio Value / 作品集价值,9.5,优势明显；补充截图、测试、案例和可解释规则。
+AI 作品集项目评分器,71.9,Good Opportunity,Low Risk,0,Monetization Potential / 变现潜力,6.6,基础良好；选择一种主收费模式并进行价格访谈。
+AI 作品集项目评分器,71.9,Good Opportunity,Low Risk,0,User Clarity / 目标用户清晰度,8.5,优势明显；收窄到身份、场景和频率均明确的用户群。
+AI 作品集项目评分器,71.9,Good Opportunity,Low Risk,0,Execution Fit / 当前能力匹配度,9.2,优势明显；拆除复杂集成，保留当前能力可完成的闭环。
