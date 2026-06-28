@@ -205,3 +205,9 @@ IdeaScoreAgent/
 ## License
 
 This project uses a custom **Portfolio License**, not MIT or GPL. Viewing, running, studying, and educational demonstration are permitted; commercial use, redistribution, or resale requires prior written permission. See [`LICENSE`](LICENSE) for the full terms and warranty disclaimer.
+
+## Managed through AgentHubControlCenter
+
+This project is part of my local-first AI Agent portfolio and can be managed through [AgentHubControlCenter](https://github.com/CHENXJC/AgentHubControlCenter), the central command center for agent manifests, safe actions, useful signals, workflow simulations, connector readiness, approval gates, and public-safe reporting.
+
+IdeaScoreAgent is registered as an idea validation module in AgentHubControlCenter.
